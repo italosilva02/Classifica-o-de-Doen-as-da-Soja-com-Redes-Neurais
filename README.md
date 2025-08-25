@@ -1,0 +1,1 @@
+# Classifica-o-de-Doen-as-da-Soja-com-Redes-Neurais
